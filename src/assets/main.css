@@ -1,0 +1,63 @@
+@import './base.css';
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.content-wrapper {
+  position: relative;
+  height: 100%; /* hoặc height: 712px của bé */
+  width: 100%;
+}
+
+
+
+
+
+.activeItem {
+  background-color: #0069fe;
+  color: white;
+}
+
+.my-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-family: "Inter Tight";
+  padding: 20px 14px;
+  color: #f9f8fc !important;
+  font-weight: 500;
+  font-size: 14px;
+  border-radius: 8px;
+}
+
+.my-btn2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-family: "Inter Tight";
+  padding: 20px 14px;
+  color: #1A2229 !important;
+  font-weight: 500;
+  font-size: 14px;
+  border-radius: 8px;
+}
+.my-btn3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-family: "Inter Tight";
+  padding: 20px 10px;
+  color: #1A2229 !important;
+  font-weight: 500;
+  font-size: 14px;
+  border-radius: 8px;
+}
+
+
+
